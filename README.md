@@ -18,4 +18,9 @@ MetaMask is a cryptocurrency wallet that allows users to manage digital assets a
 - Learned how to check wallet balances.
 - Practiced interacting with blockchain applications.
 
+### 6. Learning Objectives
+My next goal is to understand smart contract development, explore Solidity, and gain more practical experience with Web3.
+
+**Keep learning. Keep building. Keep contributing!**
+
 
